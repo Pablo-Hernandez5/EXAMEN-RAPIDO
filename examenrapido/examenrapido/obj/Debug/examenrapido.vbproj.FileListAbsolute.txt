@@ -1,0 +1,12 @@
+C:\JUAN PABLO 24843\examenrapido\examenrapido\bin\Debug\examenrapido.exe.config
+C:\JUAN PABLO 24843\examenrapido\examenrapido\bin\Debug\examenrapido.exe
+C:\JUAN PABLO 24843\examenrapido\examenrapido\bin\Debug\examenrapido.pdb
+C:\JUAN PABLO 24843\examenrapido\examenrapido\bin\Debug\examenrapido.xml
+C:\JUAN PABLO 24843\examenrapido\examenrapido\obj\Debug\examenrapido.vbprojAssemblyReference.cache
+C:\JUAN PABLO 24843\examenrapido\examenrapido\obj\Debug\examenrapido.Form1.resources
+C:\JUAN PABLO 24843\examenrapido\examenrapido\obj\Debug\examenrapido.Resources.resources
+C:\JUAN PABLO 24843\examenrapido\examenrapido\obj\Debug\examenrapido.vbproj.GenerateResource.cache
+C:\JUAN PABLO 24843\examenrapido\examenrapido\obj\Debug\examenrapido.vbproj.CoreCompileInputs.cache
+C:\JUAN PABLO 24843\examenrapido\examenrapido\obj\Debug\examenrapido.exe
+C:\JUAN PABLO 24843\examenrapido\examenrapido\obj\Debug\examenrapido.xml
+C:\JUAN PABLO 24843\examenrapido\examenrapido\obj\Debug\examenrapido.pdb
